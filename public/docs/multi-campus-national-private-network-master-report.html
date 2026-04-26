@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Summit Care Multi-Campus Private Network Infrastructure Master Report</title>
+    <style>
+      @page {
+        margin: 0.65in;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        color: #000;
+        background: #fff;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 10.5pt;
+        line-height: 1.45;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        font-size: 26pt;
+        line-height: 1.05;
+        margin-bottom: 14pt;
+      }
+
+      h2 {
+        font-size: 19pt;
+        line-height: 1.15;
+        border-bottom: 2px solid #000;
+        padding-bottom: 7pt;
+        margin-bottom: 12pt;
+      }
+
+      h3 {
+        font-size: 14pt;
+        margin-bottom: 7pt;
+      }
+
+      h4 {
+        font-size: 11.5pt;
+        margin-bottom: 5pt;
+      }
+
+      section,
+      .card,
+      table {
+        break-inside: avoid;
+      }
+
+      .cover {
+        min-height: 88vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        border: 3px solid #000;
+        padding: 36pt;
+        page-break-after: always;
+      }
+
+      .cover-subtitle {
+        font-size: 13pt;
+        max-width: 620pt;
+      }
+
+      .cover-meta {
+        margin-top: 28pt;
+        display: grid;
+        gap: 5pt;
+        font-weight: 700;
+      }
+
+      .page-section {
+        page-break-before: always;
+      }
+
+      .page-section:first-of-type {
+        page-break-before: auto;
+      }
+
+      .section-number,
+      .kicker,
+      .meta {
+        font-size: 8.5pt;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-weight: 700;
+      }
+
+      .hero-text,
+      .lead {
+        font-size: 11pt;
+      }
+
+      .callout {
+        border: 2px solid #000;
+        padding: 9pt;
+        font-weight: 700;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 10pt 0 14pt;
+      }
+
+      th,
+      td {
+        border: 1px solid #000;
+        padding: 6pt;
+        vertical-align: top;
+      }
+
+      th {
+        background: #eee;
+        text-align: left;
+      }
+
+      ul,
+      ol {
+        margin-top: 0;
+        padding-left: 18pt;
+      }
+
+      li {
+        margin-bottom: 4pt;
+      }
+
+      .card-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 9pt;
+        margin: 10pt 0 14pt;
+      }
+
+      .card {
+        border: 1px solid #000;
+        padding: 9pt;
+      }
+
+      .timeline {
+        counter-reset: item;
+      }
+
+      @media print {
+        a {
+          color: #000;
+          text-decoration: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="cover">
+        <p class="section-number">Master Project Document</p>
+        <h1>Summit Care Multi-Campus Private Network Infrastructure</h1>
+        <p class="cover-subtitle">
+          Fictional Summit Care Medical Clinic mock blueprint covering Cisco Meraki campus VPNs,
+          regional Meraki hubs, Azure VPN Gateway, private campus routing,
+          Azure cloud network configuration, master-leaf campus trusts, Entra SSO, operations,
+          budget planning, benefits, risks, and validation.
+        </p>
+        <div class="cover-meta">
+          <span>Prepared by: Sidiq Daniel</span>
+          <span>Document style: black-and-white master PDF source</span>
+          <span>Generated: 4/26/2026</span>
+        </div>
+      </section>
+      
+    <article class="page-section">
+      <p class="section-number">Section 1</p>
+      <h2>Summit Care Multi-Campus Private Network Infrastructure</h2>
+      <p class="hero-text">A fictional mock enterprise networking blueprint showing how Summit Care Medical Clinic can connect many campuses through Cisco Meraki Auto VPN, regional Meraki VPN hubs, Azure VPN Gateway, Azure route tables, private cloud services, and controlled sister-campus routing without exposing internal systems to the public internet.</p>
+      <p class="meta">Fictional Mock Company | Cisco Meraki Auto VPN | Regional Hub Architecture | Azure VPN Gateway | Private Campus Routing | Cost &amp; Risk Analysis</p>
+      
+    <table>
+      <thead>
+        <tr><th>Value</th><th>Meaning</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>10.90.0.0/16</td><td>Azure cloud network and gateway VNet</td></tr><tr><td>10.91.0.0/16</td><td>East regional campus supernet</td></tr><tr><td>10.92.0.0/16</td><td>West regional campus supernet</td></tr><tr><td>Hub</td><td>Controlled regional private WAN model</td></tr>
+      </tbody>
+    </table>
+  
+      
+    <div class="card-grid">
+      
+            <article class="card">
+              <h4>Overview &amp; Strategy</h4>
+              <p>Define the business reason, regional hub model, campus VPN design, sister-campus communication pattern, and why the network avoids an unmanaged full mesh.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Architecture &amp; Deployment</h4>
+              <p>Detail Meraki campus setup, regional hub configuration, Azure VPN Gateway, IP planning, route advertisements, firewall rules, and validation checks.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Operations &amp; Runbooks</h4>
+              <p>Document monitoring, failover, change control, troubleshooting, packet-flow validation, route reviews, and day-to-day operations.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Governance &amp; Cost</h4>
+              <p>Summarize budget planning, benefits, risks, compliance controls, operational blockers, and final recommendations for scaling the private network.</p>
+              
+              
+            </article>
+          
+    </div>
+  
+      
+    <section>
+      <p class="kicker">Mock Blueprint Notice</p>
+      <h3>Summit Care Is A Fictional Portfolio Company</h3>
+      <p class="lead">Summit Care Medical Clinic is used only as a virtual company for this infrastructure blueprint. The report does not represent a real healthcare company, real patient environment, real corporate tenant, or real production network. All domains, subnets, campus names, trust paths, and configuration examples are mock design values created for a portfolio-style project.</p>
+      
+      
+    </section>
+  
+    <section>
+      <p class="kicker">Purpose</p>
+      <h3>A Nationwide Private Network For Sister Campuses</h3>
+      <p class="lead">The project turns separate campus LANs into one governed private network fabric. Each campus keeps its local switching, VLANs, wireless, printers, voice, and user services, while Meraki VPN tunnels provide encrypted private paths to nearby regional hubs. Those hubs connect to Azure VPN Gateway so cloud workloads, centralized identity services, management tools, and approved sister-campus systems can communicate across the country.</p>
+      
+      
+    </section>
+  
+    <section>
+      <p class="kicker">Core Concept</p>
+      <h3>Campus Spokes, Regional Hubs, And Azure As The Cloud Headend</h3>
+      
+      
+    <div class="card-grid">
+      
+            <article class="card">
+              <h4>Campus Meraki MX Spokes</h4>
+              <p>Each campus deploys a Cisco Meraki MX security appliance at the edge. The MX advertises local VLAN subnets into Meraki Auto VPN and builds encrypted tunnels to its assigned regional hub instead of requiring each campus to maintain manual VPN tunnels to every other location.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Regional Meraki VPN Hubs</h4>
+              <p>Neighboring cities connect to a stronger Meraki hub site such as Queens for the East region or Phoenix for the West region. The hub concentrates spoke traffic, applies firewall policy, summarizes routes, and provides the controlled path toward Azure.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Azure VPN Gateway</h4>
+              <p>Azure hosts the cloud VPN gateway inside a dedicated GatewaySubnet. The regional Meraki hubs establish site-to-site IPsec tunnels to Azure so campus traffic can reach cloud services and cloud-hosted services can route back to every approved campus subnet.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Private Routed Fabric</h4>
+              <p>The result behaves like a private WAN: campuses can reach approved sister-campus resources, Azure-hosted systems, domain controllers, monitoring services, backups, and management jump hosts while internet-bound traffic can still break out locally at each campus.</p>
+              
+              
+            </article>
+          
+    </div>
+  
+      <p class="callout">Key idea: every campus joins the same private network fabric, but traffic still follows designed paths. Spokes talk to regional hubs, regional hubs talk to Azure, and policies decide which campuses and cloud subnets can actually communicate.</p>
+    </section>
+  
+    <section>
+      <p class="kicker">Traffic Model</p>
+      <h3>Who Talks To Whom</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Traffic Type</th><th>Path</th><th>Reason</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Campus to Azure</td><td>Campus MX -&gt; Regional Meraki Hub -&gt; Azure VPN Gateway</td><td>Gives users private access to cloud workloads, identity services, file services, monitoring, and management systems</td></tr><tr><td>Campus to Sister Campus</td><td>Campus MX -&gt; Regional Hub -&gt; Azure or Inter-Hub Route -&gt; Sister Campus Hub -&gt; Sister Campus MX</td><td>Allows approved cross-campus communication without every spoke building tunnels to every other spoke</td></tr><tr><td>Local Internet</td><td>Campus MX -&gt; Local ISP</td><td>Keeps normal SaaS and web browsing local so Azure is not used as an unnecessary internet hairpin</td></tr><tr><td>Administration</td><td>IT jump host or management subnet -&gt; Azure VPN Gateway -&gt; Regional Hub -&gt; Campus MX/LAN</td><td>Centralizes infrastructure administration and keeps management paths auditable</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      <p class="kicker">Target Outcomes</p>
+      <h3>What This Project Proves</h3>
+      
+      
+    <div class="card-grid">
+      
+            <article class="card">
+              <h4>Technical Objectives</h4>
+              
+              <ul><li>Deploy Cisco Meraki MX VPN appliances at every campus edge.</li><li>Group nearby cities behind regional Meraki VPN hubs to reduce tunnel sprawl.</li><li>Connect each regional hub to Azure VPN Gateway using site-to-site IPsec.</li><li>Advertise non-overlapping campus subnets into the private routing fabric.</li><li>Allow approved sister-campus communication through route and firewall policy.</li><li>Provide private cloud routing to Azure-hosted identity, monitoring, backup, and application workloads.</li><li>Design for growth so new campuses can be added through a repeatable template.</li></ul>
+              
+            </article>
+          
+            <article class="card">
+              <h4>Readiness Scores</h4>
+              
+              
+              
+    <table>
+      <thead>
+        <tr><th>Metric</th><th>Score</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Private WAN scalability</td><td>93%</td></tr><tr><td>Campus routing consistency</td><td>91%</td></tr><tr><td>Azure integration readiness</td><td>89%</td></tr><tr><td>Operational resilience</td><td>86%</td></tr>
+      </tbody>
+    </table>
+  
+            </article>
+          
+    </div>
+  
+      
+    </section>
+  
+    </article>
+  
+    <article class="page-section">
+      <p class="section-number">Section 2</p>
+      <h2>Overview, Purpose &amp; Regional Hub Strategy</h2>
+      <p class="hero-text">This section frames the fictional Summit Care Medical Clinic as a multi-campus national private network, explains why the Meraki regional hub model matters, and shows how Azure becomes the central cloud routing point without removing local campus autonomy.</p>
+      
+      
+      
+      
+    <section>
+      
+      <h3>Purpose</h3>
+      <p class="lead">The purpose of this mock project is to connect fictional Summit Care campuses into one private, encrypted, manageable network. The design supports sister-campus collaboration, centralized IT operations, Azure cloud workloads, identity traffic, backups, monitoring, and secure administration while keeping each campus simple enough for repeatable deployment.</p>
+      <ul><li>Create a nationwide private network across all campuses.</li><li>Use Cisco Meraki Auto VPN so branch VPN deployment is dashboard-driven and repeatable.</li><li>Place regional Meraki VPN hubs in major nearby cities so smaller campuses do not need complex VPN designs.</li><li>Connect regional hubs to Azure VPN Gateway so Azure can reach all approved campus networks.</li><li>Keep local campus services local while allowing approved private routing to sister campuses and cloud systems.</li><li>Avoid overlapping private IP ranges so routing remains clean as new campuses are added.</li><li>Document costs, operational risks, benefits, and growth considerations.</li></ul>
+      
+    </section>
+  
+    <section>
+      
+      <h3>Mock Organization Naming</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Design Item</th><th>Project Value</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Network program name</td><td>Summit Care Multi-Campus Private Network Infrastructure</td><td>Portfolio name for the full mock Meraki and Azure VPN initiative</td></tr><tr><td>Azure network</td><td>SCAZ-HUB-VNET</td><td>Central cloud VNet containing VPN Gateway, management subnet, monitoring, and shared services</td></tr><tr><td>East regional hub</td><td>SC-QUEENS-MX-HUB</td><td>Meraki hub for Queens, Manhattan, Brooklyn, Newark, and nearby campuses</td></tr><tr><td>West regional hub</td><td>SC-PHOENIX-MX-HUB</td><td>Meraki hub for Phoenix, Dallas, Denver, Los Angeles, and nearby campuses</td></tr><tr><td>Shared routing model</td><td>Campus Spoke -&gt; Regional Hub -&gt; Azure Gateway</td><td>Standard packet path for private cloud access and controlled cross-campus communication</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Why A Regional Hub Model</h3>
+      
+      
+    <div class="card-grid">
+      
+            <article class="card">
+              <h4>Less Tunnel Sprawl</h4>
+              <p>A pure full mesh gets messy as the campus count grows. Regional hubs let each campus maintain a small number of logical VPN relationships while still gaining private reachability to the rest of Summit Care.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Cleaner Operations</h4>
+              <p>IT can monitor and troubleshoot the hubs first. If several nearby campuses lose cloud connectivity, the hub path, ISP circuit, or Azure tunnel becomes the first place to inspect instead of chasing every campus independently.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Policy Control Point</h4>
+              <p>Regional hubs are natural places to apply VPN firewall rules, summarize subnets, document allowed east-west traffic, and control which internal services are reachable from each campus group.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Cloud-Ready Network</h4>
+              <p>Azure VPN Gateway becomes the cloud headend for workloads, identity services, jump hosts, monitoring, and backup systems. Summit Care can add cloud services without redesigning every campus.</p>
+              
+              
+            </article>
+          
+    </div>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Communication Principles</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Principle</th><th>Design Decision</th><th>Security Meaning</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>No overlapping subnets</td><td>Every campus receives a unique /24 or larger site allocation</td><td>Prevents route ambiguity and avoids NAT workarounds</td></tr><tr><td>Least-needed routing</td><td>Only required campus, hub, and Azure prefixes are advertised</td><td>Reduces unnecessary reachability and troubleshooting noise</td></tr><tr><td>Firewall before trust</td><td>VPN reachability does not automatically mean application authorization</td><td>Private network access is treated as transport, not permission</td></tr><tr><td>Local breakout for internet</td><td>General web traffic exits from the local campus ISP</td><td>Protects Azure VPN bandwidth and avoids needless cloud hairpinning</td></tr><tr><td>Cloud routing documented</td><td>Azure local network gateways, route tables, and UDRs are kept current</td><td>Prevents asymmetric routing and broken return paths</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Identity Trust And SSO Layer</h3>
+      <p class="lead">The private network carries the traffic, but identity decides who can actually sign in. This design keeps the old master-leaf idea from the Azure hybrid identity project: a central cloud-connected master identity domain lives in Azure, each campus keeps its own local domain, and one-way trusts let approved global users authenticate at other campuses without turning every campus into a fully trusted peer.</p>
+      
+    <table>
+      <thead>
+        <tr><th>Layer</th><th>Example Name</th><th>Function</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Azure master identity domain</td><td>SCGLOBAL.LOCAL</td><td>Central AD DS authority for traveling staff, executives, IT, shared service accounts, and global groups</td></tr><tr><td>Microsoft Entra tenant</td><td>summitcare.org</td><td>Cloud identity, Microsoft 365 sign-in, SSO, MFA, Conditional Access, audit logs, and password reset workflows</td></tr><tr><td>East campus leaf domains</td><td>SCQNS.LOCAL, SCMAN.LOCAL, SCBKLYN.LOCAL, SCNWRK.LOCAL</td><td>Local campus users, local devices, local GPOs, local resources, and campus-specific administration</td></tr><tr><td>West campus leaf domains</td><td>SCPHX.LOCAL, SCDAL.LOCAL, SCDEN.LOCAL, SCLAX.LOCAL</td><td>Local campus identity boundaries for western campus operations</td></tr><tr><td>Trust direction</td><td>Campus leaf -&gt; SCGLOBAL.LOCAL</td><td>Campus domains trust the Azure master domain for global users, but the master domain does not trust leaf campuses back</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>How Campus Sign-In Works</h3>
+      
+      
+    <ol class="timeline">
+      <li>A global user signs in at a sister campus using a UPN such as sdaniel@summitcare.org.</li><li>The campus workstation contacts its local campus domain controller first, such as SCDAL.LOCAL in Dallas.</li><li>The Dallas domain controller recognizes the UPN suffix or trusted domain path belongs to the Azure master domain.</li><li>Because SCDAL.LOCAL has an outgoing one-way trust to SCGLOBAL.LOCAL, the authentication request follows the private VPN path from Dallas to Phoenix, then to Azure VPN Gateway, then to the Azure-hosted master domain controllers.</li><li>SCGLOBAL validates the user and returns the authentication result to the campus domain controller.</li><li>The campus still applies local authorization: only approved global groups can log on, access printers, reach file shares, or administer systems at that campus.</li><li>Microsoft Entra provides SSO, MFA, Conditional Access, and cloud app access for the same user identity after sync is configured.</li>
+    </ol>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Example Packet Flow</h3>
+      
+      
+    <ol class="timeline">
+      <li>A user at the Dallas campus opens an internal application hosted in Azure.</li><li>The Dallas Meraki MX sees the destination belongs to the Azure 10.90.0.0/16 private network.</li><li>The MX encrypts the packet into Meraki Auto VPN and sends it to the Phoenix regional hub.</li><li>The Phoenix hub forwards the packet through its site-to-site IPsec tunnel to Azure VPN Gateway.</li><li>Azure route tables send the packet to the application subnet, and return traffic follows the matching route back through the gateway.</li><li>Firewall rules and application controls decide whether the session is allowed beyond basic network reachability.</li>
+    </ol>
+  
+      
+    </section>
+  
+    </article>
+  
+    <article class="page-section">
+      <p class="section-number">Section 3</p>
+      <h2>Meraki VPN, Azure Gateway, IP Scheme &amp; Deployment</h2>
+      <p class="hero-text">This section documents the build: IP addressing, Meraki MX campus setup, regional hub configuration, Azure VPN Gateway creation, IPsec tunnel parameters, route advertisements, and validation steps.</p>
+      
+      
+      
+      
+    <section>
+      
+      <h3>Private IP Addressing Plan</h3>
+      <p class="lead">The design uses a clean private addressing model so every route is predictable. Azure owns 10.90.0.0/16, the East region owns 10.91.0.0/16, and the West region owns 10.92.0.0/16. Each campus receives a non-overlapping subnet block that can be summarized at the regional level.</p>
+      
+    <table>
+      <thead>
+        <tr><th>Network Zone</th><th>CIDR</th><th>Example Systems</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Azure hub VNet</td><td>10.90.0.0/16</td><td>VPN Gateway, management jump hosts, monitoring, shared services, identity systems</td></tr><tr><td>Azure shared services subnet</td><td>10.90.10.0/24</td><td>Management servers, monitoring collectors, automation hosts, internal DNS</td></tr><tr><td>Azure application subnet</td><td>10.90.20.0/24</td><td>Private applications, file services, backup targets, internal APIs</td></tr><tr><td>Azure GatewaySubnet</td><td>10.90.254.0/27</td><td>Azure VPN Gateway instances and public gateway IPs</td></tr><tr><td>East regional supernet</td><td>10.91.0.0/16</td><td>Queens hub, Manhattan, Brooklyn, Newark, Boston expansion</td></tr><tr><td>West regional supernet</td><td>10.92.0.0/16</td><td>Phoenix hub, Dallas, Denver, Los Angeles, Seattle expansion</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Campus And Hub Subnet Assignments</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Region</th><th>Site</th><th>Subnet</th><th>Role</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>East</td><td>Queens Hub</td><td>10.91.0.0/24</td><td>Regional Meraki hub, local campus LAN, Azure tunnel endpoint</td></tr><tr><td>East</td><td>Manhattan Campus</td><td>10.91.10.0/24</td><td>Campus spoke routed through Queens</td></tr><tr><td>East</td><td>Brooklyn Campus</td><td>10.91.20.0/24</td><td>Campus spoke routed through Queens</td></tr><tr><td>East</td><td>Newark Campus</td><td>10.91.30.0/24</td><td>Campus spoke routed through Queens</td></tr><tr><td>West</td><td>Phoenix Hub</td><td>10.92.0.0/24</td><td>Regional Meraki hub, local campus LAN, Azure tunnel endpoint</td></tr><tr><td>West</td><td>Dallas Campus</td><td>10.92.10.0/24</td><td>Campus spoke routed through Phoenix</td></tr><tr><td>West</td><td>Denver Campus</td><td>10.92.20.0/24</td><td>Campus spoke routed through Phoenix</td></tr><tr><td>West</td><td>Los Angeles Campus</td><td>10.92.30.0/24</td><td>Campus spoke routed through Phoenix</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Local Campus Network Build</h3>
+      <p class="lead">Every Summit Care campus starts with a clean local LAN before VPN or cloud routing is enabled. The campus network must have predictable VLANs, gateway IPs, DHCP scopes, DNS settings, switch trunks, wireless SSIDs, and management access so Meraki Auto VPN can advertise stable networks into the private WAN.</p>
+      
+    <table>
+      <thead>
+        <tr><th>Local Component</th><th>Example Configuration</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Meraki MX edge</td><td>MX appliance with WAN1 primary ISP, WAN2 secondary ISP or LTE where available</td><td>Firewall, SD-WAN edge, DHCP relay or local DHCP, Auto VPN termination, security policy</td></tr><tr><td>Core switch</td><td>Meraki MS or Cisco Catalyst stack with uplinks to MX and access switches</td><td>Local VLAN routing or layer 2 aggregation depending on campus size</td></tr><tr><td>User VLAN</td><td>VLAN 10, 10.91.10.0/24 at Manhattan or 10.92.10.0/24 at Dallas</td><td>Workstations, laptops, and normal staff endpoints</td></tr><tr><td>Voice VLAN</td><td>VLAN 20, local /24 or /25 carved from the campus block</td><td>IP phones and voice devices with QoS policy</td></tr><tr><td>Server VLAN</td><td>VLAN 30, small static range inside the campus block</td><td>Local domain controller, print server, file cache, or application server if needed</td></tr><tr><td>Wireless staff VLAN</td><td>VLAN 40 mapped to secure staff SSID</td><td>Authenticated wireless access for managed devices</td></tr><tr><td>Guest VLAN</td><td>VLAN 50 with internet-only access</td><td>Excluded from Auto VPN so guest traffic never enters the private network</td></tr><tr><td>Management VLAN</td><td>VLAN 99 with restricted admin access</td><td>Switch, AP, printer, UPS, and infrastructure management addresses</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Campus LAN Configuration Steps</h3>
+      
+      
+    <ol class="timeline">
+      <li>Rack and cable the Meraki MX, core switch, access switches, wireless APs, ISP handoff, UPS, and any local servers.</li><li>Configure the MX WAN interface with static ISP information when available, including public IP, subnet mask, default gateway, and ISP DNS for outside resolution.</li><li>Create campus VLAN interfaces on the MX or routed core, using the approved Summit Care IP plan and reserving static ranges for servers, printers, infrastructure, and network appliances.</li><li>Create DHCP scopes for user, voice, wireless, and guest VLANs, with DHCP options for DNS, default gateway, NTP, voice options, and domain suffixes where required.</li><li>Set internal DNS for production VLANs to the local campus domain controller first, then Azure-hosted SCGLOBAL DNS as a conditional or secondary path where appropriate.</li><li>Configure switch uplinks as trunks carrying approved VLANs and access ports as role-based ports for workstations, phones, printers, APs, and management devices.</li><li>Create staff and guest SSIDs, map them to the correct VLANs, and block guest wireless from RFC1918 private ranges.</li><li>Validate local routing, DHCP leases, DNS lookup, internet breakout, printer access, and local server access before enabling VPN advertisement.</li>
+    </ol>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Cisco Meraki Campus Spoke Setup</h3>
+      
+      
+    <ol class="timeline">
+      <li>Claim the campus MX appliance in the Meraki Dashboard and place it in the correct organization and network.</li><li>Configure WAN uplinks with static public IPs where available, or document dynamic ISP behavior if static addressing is not provided.</li><li>Create campus VLANs such as users, voice, printers, servers, wireless, and management with non-overlapping subnets.</li><li>Enable site-to-site VPN and set the campus network type to spoke.</li><li>Select the assigned regional hub, such as SC-QUEENS-MX-HUB for East campuses or SC-PHOENIX-MX-HUB for West campuses.</li><li>Advertise only the campus VLANs that need private routing. Guest Wi-Fi and public-only networks should stay excluded.</li><li>Apply VPN firewall rules so only approved traffic reaches Azure and sister-campus networks.</li><li>Verify Auto VPN status, latency, loss, public IP detection, NAT traversal, and route table entries.</li>
+    </ol>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Meraki Dashboard GUI Workflow</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Dashboard Area</th><th>Configuration Action</th><th>Expected Result</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Organization -&gt; Inventory</td><td>Claim the MX, MS switches, and MR access points by serial number</td><td>Summit Care devices are available to assign to the correct campus network</td></tr><tr><td>Organization -&gt; Configuration templates</td><td>Create a campus template for baseline VLANs, firewall rules, traffic shaping, alerting, and Auto VPN defaults</td><td>New campuses inherit a repeatable standard instead of being hand-built from scratch</td></tr><tr><td>Network-wide -&gt; Configure -&gt; General</td><td>Set campus name, local time zone, tags, and address</td><td>Dashboard reporting and alerting identify the campus clearly</td></tr><tr><td>Security &amp; SD-WAN -&gt; Configure -&gt; Addressing &amp; VLANs</td><td>Enable VLANs and create local VLAN interfaces with correct subnets and DHCP settings</td><td>The MX knows the local routed networks that may later be advertised into VPN</td></tr><tr><td>Security &amp; SD-WAN -&gt; Configure -&gt; Site-to-site VPN</td><td>Set type to spoke, select the regional hub, and include only approved local networks</td><td>Campus routes appear in Auto VPN and point toward the assigned hub</td></tr><tr><td>Security &amp; SD-WAN -&gt; Configure -&gt; Firewall</td><td>Create outbound, VPN, and inter-VLAN rules for least-needed access</td><td>Guest and restricted VLANs stay isolated while production networks can reach approved services</td></tr><tr><td>Security &amp; SD-WAN -&gt; Monitor -&gt; VPN status</td><td>Check tunnel state, route table, latency, loss, and NAT traversal</td><td>The campus shows healthy encrypted connectivity to the regional hub</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Regional Meraki Hub Setup</h3>
+      
+      
+    <ol class="timeline">
+      <li>Deploy hub MX appliances with reliable power, redundant WAN circuits, and warm-spare high availability where budget allows.</li><li>Set the hub network type to hub in Meraki site-to-site VPN settings.</li><li>Add local hub subnets and allow the hub to receive route advertisements from campus spokes.</li><li>Build the non-Meraki site-to-site IPsec tunnel from the hub MX to Azure VPN Gateway.</li><li>Advertise Azure private ranges to the campus spokes through the hub path.</li><li>Configure VPN firewall rules for campus-to-campus and campus-to-Azure traffic.</li><li>Document the hub public IPs, shared keys, IKE/IPsec parameters, advertised prefixes, and failover behavior.</li><li>Test spoke-to-hub, hub-to-Azure, and spoke-to-Azure packet flows before onboarding more campuses.</li>
+    </ol>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Regional Hub Equipment And Core Design</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Hub Element</th><th>Recommended Design</th><th>Reason</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Meraki MX hub pair</td><td>Two appropriately sized MX appliances in warm-spare HA</td><td>Keeps regional VPN service available if one appliance fails</td></tr><tr><td>ISP circuits</td><td>Two diverse business circuits with static public IPs</td><td>Supports failover and gives Azure stable peer addresses</td></tr><tr><td>Core switching</td><td>Redundant Meraki MS or Cisco Catalyst core switches</td><td>Provides resilient local switching for the hub campus and management networks</td></tr><tr><td>Local server segment</td><td>Small server VLAN for local DC, monitoring collector, or cache if needed</td><td>Keeps regional services near spokes while Azure remains the main shared-services hub</td></tr><tr><td>Management segment</td><td>Restricted management VLAN with jump-host-only access</td><td>Protects Meraki, switch, UPS, and infrastructure administration</td></tr><tr><td>Routing boundary</td><td>Hub MX handles Auto VPN and Azure IPsec, while core switch may run local OSPF/static routes internally</td><td>Separates LAN routing from private WAN termination cleanly</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Azure VPN Gateway Build</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Azure Component</th><th>Recommended Configuration</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Virtual network</td><td>SCAZ-HUB-VNET 10.90.0.0/16</td><td>Central private cloud network for shared services and VPN termination</td></tr><tr><td>GatewaySubnet</td><td>10.90.254.0/27 or larger</td><td>Required subnet where Azure deploys VPN Gateway instances</td></tr><tr><td>VPN Gateway SKU</td><td>VpnGw1AZ for smaller pilots, VpnGw2AZ or higher for production growth</td><td>Controls throughput, tunnel scale, resiliency, and cost</td></tr><tr><td>Public IP</td><td>Static, standard SKU</td><td>Public endpoint used by Meraki hubs for IPsec tunnels</td></tr><tr><td>Local network gateway</td><td>One object per regional Meraki hub</td><td>Represents the hub public IP and on-premises address prefixes</td></tr><tr><td>Connection</td><td>Route-based site-to-site IPsec with strong shared key</td><td>Creates encrypted tunnel between Azure and each regional hub</td></tr><tr><td>Route tables</td><td>UDRs for campus prefixes where needed</td><td>Ensures Azure subnets know how to return traffic to campus networks</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Azure Cloud Network And VM Build</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Azure Resource</th><th>Summit Care Mock Configuration</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Resource group</td><td>RG-SC-HUB-NETWORK</td><td>Container for the hub VNet, VPN Gateway, public IPs, route tables, NSGs, and monitoring</td></tr><tr><td>Hub VNet</td><td>SCAZ-HUB-VNET, 10.90.0.0/16</td><td>Central Azure private network that all regional hubs route toward</td></tr><tr><td>Identity subnet</td><td>10.90.10.0/24</td><td>SCGLOBAL domain controllers, DNS, and identity support servers</td></tr><tr><td>Application subnet</td><td>10.90.20.0/24</td><td>Private internal applications reachable from campuses over VPN</td></tr><tr><td>Management subnet</td><td>10.90.30.0/24</td><td>Jump hosts, monitoring tools, admin workstations, and automation hosts</td></tr><tr><td>GatewaySubnet</td><td>10.90.254.0/27</td><td>Required subnet for Azure VPN Gateway instances</td></tr><tr><td>Static public IP</td><td>Standard SKU static public IP on Azure VPN Gateway</td><td>Stable VPN peer IP for Meraki regional hub tunnels</td></tr><tr><td>Azure VMs</td><td>SCGLOBAL-DC01 10.90.10.10, SCGLOBAL-DC02 10.90.10.11, SC-MGMT01 10.90.30.10</td><td>Mock cloud servers for identity, DNS, management, and validation</td></tr><tr><td>Network security groups</td><td>Subnet-level allow rules for required AD, DNS, management, monitoring, and app ports</td><td>Prevents VPN reachability from becoming unrestricted server access</td></tr><tr><td>Route tables</td><td>UDRs for 10.91.0.0/16 and 10.92.0.0/16 pointing to the virtual network gateway</td><td>Ensures Azure workloads know how to return traffic to campuses</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Azure Network Configuration Checklist</h3>
+      
+      
+    <ol class="timeline">
+      <li>Create the Azure resource group for the network hub, such as RG-SC-HUB-NETWORK.</li><li>Create SCAZ-HUB-VNET with address space 10.90.0.0/16.</li><li>Create subnets for shared services, identity/domain controllers, management jump hosts, monitoring, application workloads, and GatewaySubnet.</li><li>Deploy Azure VPN Gateway into GatewaySubnet using a route-based gateway SKU sized for the pilot or production rollout.</li><li>Create a static standard public IP for the VPN Gateway and record it in the VPN design document.</li><li>Create one local network gateway for each Meraki regional hub, including the hub public IP and on-premises address prefixes.</li><li>Create site-to-site VPN connections from Azure VPN Gateway to each Meraki hub using matching IPsec/IKE settings and long shared keys stored in a vault.</li><li>Attach route tables to Azure subnets so 10.91.0.0/16 and 10.92.0.0/16 return through the virtual network gateway.</li><li>Configure NSGs to allow only approved campus-to-cloud ports such as DNS, Kerberos, LDAP/LDAPS, RDP from jump hosts, monitoring, backup, and application ports.</li><li>Enable VPN Gateway diagnostics, connection logs, metrics, alerts, and Network Watcher flow visibility where required.</li>
+    </ol>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Azure VM Configuration Steps</h3>
+      
+      
+    <ol class="timeline">
+      <li>Deploy SCGLOBAL-DC01 and SCGLOBAL-DC02 as Windows Server VMs in the Azure identity subnet with static private IP addresses.</li><li>Promote the VMs into the mock SCGLOBAL.LOCAL Active Directory domain and configure AD-integrated DNS.</li><li>Set Azure VNet DNS servers to the SCGLOBAL domain controller IPs so Azure workloads can resolve internal Summit Care names.</li><li>Deploy SC-MGMT01 as a management jump host in the management subnet and restrict RDP/SSH access to approved admin source ranges.</li><li>Install monitoring agents and enable Azure diagnostics for VMs, VPN Gateway, public IPs, and network security groups.</li><li>Create backup policies or recovery vault settings for key Azure VMs if the mock project includes continuity documentation.</li><li>Validate that Azure VMs can reach campus domain controllers, hub MX inside addresses, and approved campus test hosts over the VPN path.</li>
+    </ol>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Azure And Meraki IPsec Parameters</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Setting</th><th>Design Choice</th><th>Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>VPN type</td><td>Route-based IPsec/IKE</td><td>Preferred for Azure VPN Gateway and multiple private prefixes</td></tr><tr><td>IKE version</td><td>IKEv2 where supported</td><td>Stronger modern default than IKEv1</td></tr><tr><td>Encryption</td><td>AES256</td><td>Aligns with common enterprise VPN standards</td></tr><tr><td>Integrity</td><td>SHA256</td><td>Use matching settings on Azure and Meraki</td></tr><tr><td>Diffie-Hellman group</td><td>Group 14 or stronger where supported</td><td>Improves key exchange strength</td></tr><tr><td>Perfect Forward Secrecy</td><td>Enabled when supported by both sides</td><td>Protects historical sessions if a key is compromised later</td></tr><tr><td>Shared key</td><td>Long random secret stored in a password vault</td><td>Rotate during major changes or suspected exposure</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Meraki Dashboard Configuration Checklist</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Configuration Area</th><th>Campus Spoke Setting</th><th>Regional Hub Setting</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Network role</td><td>Site-to-site VPN mode set to spoke</td><td>Site-to-site VPN mode set to hub</td></tr><tr><td>Hub selection</td><td>Select nearest regional hub such as Queens or Phoenix</td><td>Accept spokes from assigned campuses</td></tr><tr><td>Local networks</td><td>Advertise only production VLANs that need private routing</td><td>Advertise hub LANs and Azure-reachable networks as designed</td></tr><tr><td>Non-Meraki VPN peer</td><td>Usually none at the spoke layer</td><td>Azure VPN Gateway public IP configured as non-Meraki peer</td></tr><tr><td>Firewall rules</td><td>Limit campus access to required Azure and sister-campus services</td><td>Control inter-campus and campus-to-cloud traffic centrally</td></tr><tr><td>Uplink design</td><td>Primary ISP, optional secondary ISP or LTE</td><td>Dual ISP strongly preferred with HA MX pair where budget allows</td></tr><tr><td>Monitoring</td><td>Track Auto VPN status, loss, latency, uplinks, and device health</td><td>Track spoke tunnel health plus Azure tunnel status</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Routing, Route Exchange And OSPF Design</h3>
+      <p class="lead">Summit Care uses Meraki Auto VPN route advertisement for most campus-to-hub reachability and Azure local network gateway prefixes for cloud return paths. OSPF can still be part of the local hub/core design, but it should be introduced deliberately so dynamic routing does not advertise unintended routes into the private WAN.</p>
+      
+    <table>
+      <thead>
+        <tr><th>Routing Area</th><th>Recommended Method</th><th>Design Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Campus VLANs to MX</td><td>Static VLAN interfaces or routed core default route to MX</td><td>Small campuses can let the MX route VLANs directly; larger campuses can route on the core and send default/private traffic to the MX</td></tr><tr><td>Campus spokes to regional hub</td><td>Meraki Auto VPN route advertisement</td><td>The spoke advertises selected local VLANs to the assigned hub through the Meraki dashboard</td></tr><tr><td>Hub LAN to hub MX</td><td>Static routes or OSPF between core switch/router and MX where supported by the selected design</td><td>Useful when the hub has internal routed networks behind a core switch</td></tr><tr><td>Hub to Azure</td><td>Non-Meraki IPsec VPN plus Azure local network gateway prefixes</td><td>Azure learns which on-premises prefixes belong behind each Meraki hub from the configured local network gateway</td></tr><tr><td>Azure subnets to campuses</td><td>Azure UDRs to virtual network gateway</td><td>Azure workloads return traffic for 10.91.0.0/16 and 10.92.0.0/16 through Azure VPN Gateway</td></tr><tr><td>OSPF boundary</td><td>Optional OSPF at hub/core, not required for every campus</td><td>Keep OSPF scoped to hub LAN routing or concentrator designs; do not let guest, lab, or management-only routes leak into the WAN</td></tr><tr><td>Route summarization</td><td>Summarize East as 10.91.0.0/16 and West as 10.92.0.0/16 where practical</td><td>Makes Azure route tables and hub documentation easier to manage</td></tr>
+      </tbody>
+    </table>
+  
+      <p class="callout">Important design note: Meraki Auto VPN does not require OSPF for normal spoke-to-hub operation. OSPF is best documented as an optional hub/core routing tool, while Meraki dashboard route advertisement and Azure gateway route configuration carry the main private WAN design.</p>
+    </section>
+  
+    <section>
+      
+      <h3>Campus Master-Leaf Trust Setup</h3>
+      <p class="lead">Trust setup depends on the private network being healthy first. DNS, routing, firewall policy, and time synchronization must work before Active Directory trusts or SSO testing will be reliable.</p>
+      
+    <ol class="timeline">
+      <li>Deploy Azure-hosted domain controllers for SCGLOBAL.LOCAL in the 10.90.10.0/24 identity subnet.</li><li>Configure internal DNS in Azure and confirm SCGLOBAL domain controllers resolve correctly from Azure management hosts.</li><li>Allow required AD DS traffic from campus domain controllers to Azure domain controllers across the VPN path, including DNS, Kerberos, LDAP/LDAPS, RPC, SMB, and global catalog where required.</li><li>Create DNS conditional forwarders on each campus domain so SCGLOBAL.LOCAL resolves to the Azure domain controller IPs.</li><li>Confirm time sync across campuses and Azure because Kerberos authentication is time-sensitive.</li><li>From each campus domain, create an outgoing one-way trust to SCGLOBAL.LOCAL.</li><li>Do not create direct campus-to-campus trusts unless a specific business case is approved.</li><li>Create global groups in SCGLOBAL for roles such as Global-Clinicians, Traveling-Staff, Network-Admins, and Helpdesk-Roaming.</li><li>Add those SCGLOBAL groups to local campus groups only where sign-in or resource access is approved.</li><li>Test with one pilot global user at one pilot campus before enabling the model nationwide.</li>
+    </ol>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>End-To-End Communication Flow</h3>
+      
+      
+    <ol class="timeline">
+      <li>A Summit Care workstation receives an IP address from the local campus DHCP scope and uses the local campus gateway for routing.</li><li>For local traffic, the workstation stays inside the campus LAN, reaching printers, phones, access points, and local servers without touching Azure.</li><li>For approved sister-campus traffic, the local MX recognizes the destination as a private VPN route and encrypts the packet into Meraki Auto VPN toward the regional hub.</li><li>For Azure traffic, the regional hub forwards the packet through the site-to-site IPsec tunnel to Azure VPN Gateway.</li><li>Azure route tables deliver the packet to the target subnet, such as identity, application, or management.</li><li>Return traffic follows Azure UDRs back to Azure VPN Gateway, then to the correct regional Meraki hub, then to the original campus spoke.</li><li>Authentication traffic follows the same private path when campus domain controllers contact SCGLOBAL domain controllers for trust referrals, DNS, Kerberos, LDAP, or global catalog services.</li>
+    </ol>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>SSO And Cross-Campus User Access</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Access Scenario</th><th>Required Configuration</th><th>Expected Behavior</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Microsoft 365 and cloud apps</td><td>Sync SCGLOBAL identities to Microsoft Entra with matching UPN suffixes, MFA, and Conditional Access</td><td>User signs in once with cloud identity and receives SSO to approved cloud apps</td></tr><tr><td>Global user at sister campus workstation</td><td>Campus trusts SCGLOBAL and local GPO allows approved global group logon</td><td>User can sign in at the sister campus while local-only users remain restricted</td></tr><tr><td>Local campus user at another campus</td><td>No campus-to-campus trust and deny-logon GPOs for local-only users</td><td>Local-only user cannot roam into another campus by default</td></tr><tr><td>Admin access to campus devices</td><td>Privileged SCGLOBAL group added to local admin or delegated support groups with MFA-protected admin process</td><td>IT can support campuses over the private network without shared local passwords</td></tr><tr><td>Cloud-hosted internal application</td><td>Azure app uses Entra SSO or AD-integrated auth and routes privately through Azure VPN Gateway</td><td>Approved campus users access the app over private IP paths with identity enforcement</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Route Advertisement Rules</h3>
+      
+      
+    <div class="card-grid">
+      
+            <article class="card">
+              <h4>Campus To Hub</h4>
+              <p>Campus MX appliances advertise only private production VLANs that need access to Azure or sister-campus services. Guest, lab, and public-only VLANs are excluded from VPN advertisement.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Hub To Azure</h4>
+              <p>Each regional hub presents its campus supernet or specific campus prefixes to Azure through the local network gateway. Azure must know how to return traffic to every campus that should be reachable.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Azure To Campus</h4>
+              <p>Azure route tables send 10.91.0.0/16 and 10.92.0.0/16 traffic to the virtual network gateway. Application subnets and management subnets should share consistent return routes.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Campus To Campus</h4>
+              <p>Sister-campus routing is enabled only where required. Firewall policy should restrict sensitive systems so private reachability does not become uncontrolled east-west movement.</p>
+              
+              
+            </article>
+          
+    </div>
+  
+      <p class="callout">Validation target: a workstation in Dallas should reach an approved Azure private IP and an approved sister-campus service, but it should not reach guest networks, management-only devices, or restricted server VLANs.</p>
+    </section>
+  
+    </article>
+  
+    <article class="page-section">
+      <p class="section-number">Section 4</p>
+      <h2>Operations, Monitoring, Failover &amp; Runbooks</h2>
+      <p class="hero-text">This section explains how the national private network is operated after deployment: monitoring, failover testing, route validation, troubleshooting, change control, and evidence collection.</p>
+      
+      
+      
+      
+    <section>
+      
+      <h3>Daily Monitoring Workflow</h3>
+      <p class="lead">A private network is only valuable if it stays observable. Operations should combine Meraki Dashboard health, Azure VPN metrics, route checks, ISP status, alerting, and user-impact validation.</p>
+      
+    <ol class="timeline">
+      <li>Review Meraki Dashboard VPN status for every campus and regional hub.</li><li>Check Auto VPN tunnel health, latency, packet loss, NAT type, uplink status, and device availability.</li><li>Review Azure VPN Gateway tunnel status, ingress/egress throughput, tunnel flaps, and gateway health metrics.</li><li>Confirm that monitoring collectors can reach key campus infrastructure such as MX appliances, switches, access points, domain controllers, and servers.</li><li>Review help desk tickets for symptoms that map to route changes, ISP degradation, DNS failures, or hub outages.</li><li>Record tunnel health and major events as operational evidence for audits and post-incident reviews.</li>
+    </ol>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Failover Design</h3>
+      
+      
+    <div class="card-grid">
+      
+            <article class="card">
+              <h4>Dual ISP At Hubs</h4>
+              <p>Regional hubs should use two diverse ISP circuits. If one circuit fails, the hub keeps VPN service alive through the secondary uplink and Meraki Auto VPN reconverges.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Warm-Spare MX Pair</h4>
+              <p>Hub locations should use an HA pair where possible. One MX acts as active, the spare is ready to assume traffic if the active unit fails.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Azure Zone-Redundant Gateway</h4>
+              <p>For production, an availability-zone capable VPN Gateway SKU improves cloud-side resiliency and lowers the chance that one Azure infrastructure event breaks all private routing.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Documented Alternate Paths</h4>
+              <p>Critical campuses should have a documented temporary path, such as LTE backup or a secondary regional hub assignment, for emergency operations.</p>
+              
+              
+            </article>
+          
+    </div>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Troubleshooting Runbook</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Symptom</th><th>Likely Area</th><th>First Checks</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>One campus cannot reach Azure</td><td>Campus MX, local ISP, spoke VPN</td><td>Check MX uplinks, Auto VPN status, advertised VLANs, and VPN firewall rules</td></tr><tr><td>All East campuses cannot reach Azure</td><td>Queens hub or Azure tunnel</td><td>Check Queens hub WAN, non-Meraki VPN tunnel, Azure connection status, and local network gateway prefixes</td></tr><tr><td>Azure can reach East but not West</td><td>West hub route or tunnel</td><td>Check Phoenix public IP, shared key, IPsec parameters, and Azure route table entries for 10.92.0.0/16</td></tr><tr><td>Campus can ping but app fails</td><td>Firewall, DNS, or application policy</td><td>Check DNS resolution, allowed ports, server firewall, and application authorization</td></tr><tr><td>Inter-campus traffic takes wrong path</td><td>Route advertisement or summary conflict</td><td>Check overlapping prefixes, route priority, hub selection, and Azure UDRs</td></tr><tr><td>VPN flaps during business hours</td><td>ISP quality, MTU, NAT traversal, device load</td><td>Review loss/latency graphs, event logs, firmware, CPU, and WAN failover events</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Change Control Rules</h3>
+      
+      <ul><li>Never add a campus subnet until it is checked for overlap against the full national IP plan.</li><li>Record every route advertisement, VPN firewall rule, local network gateway prefix, and Azure UDR change.</li><li>Pilot route changes with one campus or test VLAN before applying them to a whole region.</li><li>Schedule tunnel parameter changes during maintenance windows because IPsec renegotiation may interrupt traffic.</li><li>Keep current shared keys in a secure vault and do not paste them into tickets or screenshots.</li><li>Export or screenshot pre-change Meraki and Azure VPN status so rollback has a known-good reference.</li></ul>
+      
+    </section>
+  
+    <section>
+      
+      <h3>Validation Tests</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Test</th><th>Command Or Tool</th><th>Expected Result</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Campus to Azure private IP</td><td>ping, Test-NetConnection, or application login</td><td>Allowed Azure services respond through the VPN path</td></tr><tr><td>Azure to campus device</td><td>Azure VM ping or TCP test to campus server</td><td>Return path reaches the campus through the correct regional hub</td></tr><tr><td>Sister-campus service access</td><td>TCP test from one campus to approved remote service</td><td>Only approved ports and destinations are reachable</td></tr><tr><td>Blocked VLAN test</td><td>Attempt access from guest or restricted VLAN</td><td>Traffic is denied or never advertised into VPN</td></tr><tr><td>Hub failover test</td><td>Disconnect primary hub WAN during maintenance window</td><td>VPN reconverges on secondary WAN or HA peer within expected time</td></tr><tr><td>Route inventory review</td><td>Meraki route table and Azure effective routes</td><td>Prefixes match the documented IP plan with no surprise routes</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Identity And Trust Validation Tests</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Test</th><th>Command Or Tool</th><th>Expected Result</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Campus DNS to Azure master domain</td><td>nslookup SCGLOBAL.LOCAL and domain controller SRV lookups</td><td>Campus domain controllers resolve Azure-hosted master domain controllers</td></tr><tr><td>Domain trust health</td><td>Active Directory Domains and Trusts or nltest /domain_trusts</td><td>Each campus shows the expected one-way trust to SCGLOBAL</td></tr><tr><td>Secure channel and DC discovery</td><td>nltest /dsgetdc:SCGLOBAL.LOCAL from campus DC</td><td>Campus can locate a master domain controller through the VPN path</td></tr><tr><td>Global user sign-in</td><td>Pilot workstation logon using global UPN</td><td>Approved global user signs in at sister campus and receives correct policies</td></tr><tr><td>Local user restriction</td><td>Attempt logon using a local-only user from another campus</td><td>Access is denied unless explicitly approved</td></tr><tr><td>Cloud SSO</td><td>Microsoft 365 or Entra-integrated app sign-in</td><td>User receives MFA/Conditional Access challenge and SSO to approved apps</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Ongoing Operations</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Workflow</th><th>Operational Action</th><th>Validation</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>New campus onboarding</td><td>Assign subnet, claim MX, configure VLANs, set spoke mode, pick hub, advertise approved routes</td><td>Campus reaches Azure and approved sister-campus services</td></tr><tr><td>New Azure workload</td><td>Place workload in approved subnet, update NSGs and UDRs, confirm gateway return path</td><td>Campus users reach the private workload without public exposure</td></tr><tr><td>Policy update</td><td>Modify VPN firewall rules at campus or hub level</td><td>Allowed traffic succeeds and restricted traffic remains blocked</td></tr><tr><td>Firmware maintenance</td><td>Schedule Meraki firmware upgrades by region</td><td>Tunnels return healthy and no campus remains offline</td></tr><tr><td>Quarterly review</td><td>Review routes, inactive sites, costs, tunnel health, and firewall policy</td><td>Documentation matches production behavior</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    </article>
+  
+    <article class="page-section">
+      <p class="section-number">Section 5</p>
+      <h2>Governance, Budget, Benefits, Risks &amp; Final Recommendations</h2>
+      <p class="hero-text">This closing section explains the value of the national private network, estimates cost categories, identifies operational risks, and provides final recommendations for a scalable Meraki and Azure VPN architecture.</p>
+      
+      
+      
+      
+    <section>
+      
+      <h3>Budget Categories</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Cost Area</th><th>What To Budget</th><th>Planning Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Meraki MX appliances</td><td>One MX per campus, plus larger hub MX models and HA spares for regional hubs</td><td>Size by throughput, VPN tunnel count, security feature use, and expected growth</td></tr><tr><td>Meraki licensing</td><td>Enterprise or Advanced Security licenses for every MX</td><td>Advanced Security increases cost but adds security features such as IDS/IPS and content controls</td></tr><tr><td>ISP circuits</td><td>Primary and secondary internet at hubs, primary internet at campuses, optional LTE backup</td><td>Hub circuits need stronger SLA, bandwidth, and diversity than small campus circuits</td></tr><tr><td>Azure VPN Gateway</td><td>Hourly gateway charge plus data transfer</td><td>VpnGw1AZ can fit pilots; production may need VpnGw2AZ or higher for throughput and resiliency</td></tr><tr><td>Azure public IP and logging</td><td>Static public IP, Log Analytics, Network Watcher, diagnostic storage</td><td>Operational visibility is not free but saves time during incidents</td></tr><tr><td>Implementation labor</td><td>Design, staging, cabling, dashboard configuration, Azure deployment, testing, documentation</td><td>Repeatable templates reduce cost after the first few campus deployments</td></tr><tr><td>Operations</td><td>Monitoring, firmware management, change control, quarterly reviews, incident response</td><td>Budget ongoing time, not just initial hardware and cloud spend</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Example Budget Shape</h3>
+      <p class="lead">Exact pricing depends on MX model, license tier, bandwidth, Azure region, gateway SKU, and ISP contracts. A realistic plan separates one-time capital-style purchases from monthly recurring spend so leadership understands both deployment cost and long-term run rate.</p>
+      
+    <table>
+      <thead>
+        <tr><th>Phase</th><th>Typical Spend Type</th><th>Cost Driver</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Pilot</td><td>2 hubs, 3 to 5 campuses, one Azure VPN Gateway</td><td>Validates routing, Meraki templates, Azure tunnel behavior, monitoring, and operations</td></tr><tr><td>Regional rollout</td><td>Add campus MX units, licenses, ISP upgrades, and hub HA</td><td>Expands the repeatable pattern across nearby sister campuses</td></tr><tr><td>National rollout</td><td>Multiple regional hubs, stronger Azure gateway SKU, more logging and support coverage</td><td>Adds scale, redundancy, and operational process</td></tr><tr><td>Steady state</td><td>Licenses, Azure gateway hours, ISP bills, monitoring, maintenance labor</td><td>The ongoing cost of keeping the private network reliable</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Business And Technical Benefits</h3>
+      
+      
+    <div class="card-grid">
+      
+            <article class="card">
+              <h4>Private Nationwide Connectivity</h4>
+              <p>Campuses can securely reach shared services, sister-campus applications, Azure workloads, management systems, and centralized infrastructure without publishing those systems to the internet.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Repeatable Campus Deployment</h4>
+              <p>Meraki templates and the regional hub pattern make new campus onboarding predictable: assign subnet, ship MX, apply template, select hub, validate routes, and document.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Cloud Integration</h4>
+              <p>Azure VPN Gateway gives Summit Care a stable private path to cloud applications, identity services, backup platforms, monitoring, and future hybrid-cloud projects.</p>
+              
+              
+            </article>
+          
+            <article class="card">
+              <h4>Operational Visibility</h4>
+              <p>Meraki Dashboard and Azure monitoring provide practical visibility into tunnel health, uplink status, latency, packet loss, route changes, and gateway performance.</p>
+              
+              
+            </article>
+          
+    </div>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Risks And Mitigations</h3>
+      
+      
+    <table>
+      <thead>
+        <tr><th>Risk</th><th>Impact</th><th>Mitigation</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Regional hub failure</td><td>All spokes in that region may lose Azure and sister-campus reachability</td><td>Use HA MX pairs, dual ISP circuits, tested failover, and a temporary alternate hub plan</td></tr><tr><td>Azure VPN Gateway bottleneck</td><td>Cloud access slows or drops during high traffic periods</td><td>Choose the right SKU, monitor throughput, avoid unnecessary internet hairpinning, and scale when utilization trends rise</td></tr><tr><td>Overlapping campus subnets</td><td>Routes become ambiguous and traffic goes to the wrong place or fails entirely</td><td>Maintain a central IP registry and block deployment until subnet review is complete</td></tr><tr><td>Too-broad east-west access</td><td>A compromised campus can probe more internal systems than necessary</td><td>Use VPN firewall rules, segmentation, least-needed routes, and application authentication</td></tr><tr><td>Weak shared-key handling</td><td>Tunnel credentials could be exposed in tickets, screenshots, or documents</td><td>Use a password vault, rotate keys, and restrict access to VPN configuration</td></tr><tr><td>Poor documentation</td><td>Troubleshooting becomes slow and risky after staff changes</td><td>Maintain current diagrams, route tables, tunnel settings, circuit inventory, and rollback plans</td></tr><tr><td>ISP instability</td><td>VPN tunnels flap even when Meraki and Azure are configured correctly</td><td>Buy diverse circuits at hubs, monitor packet loss, and escalate with evidence from dashboard graphs</td></tr>
+      </tbody>
+    </table>
+  
+      
+    </section>
+  
+    <section>
+      
+      <h3>Security And Compliance Controls</h3>
+      
+      <ul><li>Encrypt campus-to-hub and hub-to-Azure traffic with IPsec VPN.</li><li>Restrict VPN route advertisements to production networks that actually need private access.</li><li>Use VPN firewall rules to control campus-to-campus and campus-to-cloud traffic.</li><li>Keep management networks separate from normal user VLANs.</li><li>Log Azure VPN Gateway diagnostics and Meraki VPN events for incident review.</li><li>Use named administrator accounts, MFA, and role-based dashboard access for Meraki and Azure portals.</li><li>Review routes, firewall rules, administrator access, and inactive networks on a recurring schedule.</li></ul>
+      
+    </section>
+  
+    <section>
+      
+      <h3>Final Summary</h3>
+      <p class="lead">The final design creates a scalable national private network without forcing every campus into a fragile manual tunnel mesh. Each campus uses Cisco Meraki MX as a spoke, nearby cities connect into regional Meraki hubs, the hubs establish secure IPsec tunnels to Azure VPN Gateway, and Azure route tables provide return paths to approved campus prefixes. This lets sister campuses communicate over private routes, lets Azure-hosted services reach campuses, and gives IT a consistent way to add new sites. The strongest production version includes non-overlapping IP space, hub HA, dual ISP links, Azure zone-redundant VPN Gateway, documented firewall rules, monitored tunnel health, and clear budget ownership for hardware, licenses, cloud gateway cost, circuits, and operations.</p>
+      
+      
+    </section>
+  
+    </article>
+  
+    </main>
+  </body>
+</html>
